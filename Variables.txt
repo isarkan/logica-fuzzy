@@ -1,0 +1,27 @@
+Estado del motor:
+	Bueno: Motor en excelentes condiciones, mantenimiento regular y funcionamiento eficiente.
+	Regular: Algunos problemas menores detectados, mantenimiento irregular o rendimiento reducido.
+	Malo: Problemas significativos en el motor, mal funcionamiento.
+
+Condiciones de los frenos:
+	Bueno: Frenos en buen estado, capacidad de frenado óptima.
+	Regular: Algunos desgastes o sonidos al frenar el vehiculo.
+	Malo: Frenos desgastados, problemas serios que afectan la capacidad de frenado.
+	
+Emisiones contaminantes:
+	Bueno: Bajas emisiones, cumple con los estándares medioambientales.
+	Regular: Emisiones ligeramente superiores a los estándares, pero no críticas.
+	Malo: Altas emisiones, incumplimiento significativo de las normas ambientales.
+
+Inspección de documentación:
+	Bueno: Documentación completa y al día del vehiculo.
+	Regular: Alguna documentación vencida o faltante del vehiculo.
+	Malo: Documentación vencida o ausente.
+
+Calidad de las llantas:
+	Bueno: Llantas en buen estado, con suficiente banda de rodamiento y presión adecuada.
+	Regular: Desgaste moderado de llantas, presión ligeramente baja o banda de rodamiento reducida.
+	Malo: Llantas desgastadas, presión baja o banda de rodamiento con turupes.
+
+
+
